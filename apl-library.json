@@ -1,20 +1,20 @@
 {
-  "name": "protobuf_to_pydantic",
-  "package": "protobuf_to_pydantic",
-  "version": "1.0.0",
-  "title": "مكتبة protobuf_to_pydantic — مكتبة protobuf_to_pydantic للغة APL للغة APL",
-  "description": "مكتبة protobuf_to_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة protobuf_to_pydantic.",
-  "entry": "protobuf_to_pydantic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "protobuf_to_pydantic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "protobuf_to_pydantic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-protobuf_to_pydantic"
+ "name": "protobuf_to_pydantic",
+ "package": "protobuf_to_pydantic",
+ "version": "1.0.0",
+ "title": "مكتبة protobuf_to_pydantic للغة APL",
+ "description": "مكتبة protobuf_to_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة protobuf_to_pydantic.",
+ "entry": "protobuf_to_pydantic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "protobuf_to_pydantic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "protobuf_to_pydantic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-protobuf_to_pydantic"
 }
